@@ -28,4 +28,4 @@ This repository is a central hub that links to my key projects and briefly expla
 ## Contact
 
 - GitHub: [github.com/sriramns13](https://github.com/sriramns13)  
-- Email: [sriramns13@gmail.com](sriramns13@gmail.com)
+- Email: [sriramns13@gmail.com](mailto:sriramns13@gmail.com)
