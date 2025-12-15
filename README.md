@@ -13,7 +13,15 @@ This repository is a central hub that links to my key projects and briefly expla
 
 - Built an end‑to‑end ML pipeline to predict hotel booking cancellations for INN Hotels Group (Portugal).  
 - Performed extensive EDA, handled duplicate and anomalous records, and engineered features such as lead time and special requests.  
-- Compared logistic regression with a decision tree model; selected a post‑pruned decision tree achieving an F1 score of around 0.90 on the test set, with balanced precision and recall.  
+- Compared logistic regression with a decision tree model; selected a post‑pruned decision tree achieving an F1 score of around 0.90 on the test set, with balanced precision and recall.
+
+### 2. EasyVisa: US Visa Approval Prediction
+**Repository:** [easyvisa-visa-approval](https://github.com/sriramns13/easyvisa-visa-approval)
+
+- Built tree‑based models (Decision Tree, Random Forest, Bagging, AdaBoost, XGBoost) to predict US employment‑based visa certification vs denial.
+- Handled class imbalance with SMOTE and random undersampling; tuned XGBoost via GridSearchCV to reach ~0.80 F1 on the test set.
+- Derived business insights on how education, full‑time employment, training requirements, continent, and wage structure influence visa approval likelihood.
+  
 
 ---
 
