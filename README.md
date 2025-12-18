@@ -21,7 +21,13 @@ This repository is a central hub that links to my key projects and briefly expla
 - Built tree‑based models (Decision Tree, Random Forest, Bagging, AdaBoost, XGBoost) to predict US employment‑based visa certification vs denial.
 - Handled class imbalance with SMOTE and random undersampling; tuned XGBoost via GridSearchCV to reach ~0.80 F1 on the test set.
 - Derived business insights on how education, full‑time employment, training requirements, continent, and wage structure influence visa approval likelihood.
-  
+
+### 3. Online Retail Customer Churn Prediction
+**Repository:**[Online-Retail-Customer-Churn-Prediction](https://github.com/sriramns13/Online-Retail-Customer-Churn-Prediction)
+
+- Performed EDA on 1,000 online retail customers to understand demographics, spending behaviour, satisfaction, engagement and churn patterns.
+- Built Decision Tree, XGBoost and AdaBoost models and selected a tuned AdaBoost classifier focused on high Recall to correctly identify most churners.
+- Used feature importances to show how transaction amount, recency, income and tenure relate to churn and translated results into concrete retention strategies (discounts, loyalty benefits, re‑engagement campaigns).
 
 ---
 
